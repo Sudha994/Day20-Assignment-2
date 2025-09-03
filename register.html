@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Community Summer Festival 2025</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="bg-primary text-white">
+        <div class="container">
+            <div class="row py-3">
+                <div class="col-12 text-center">
+                    <h1 class="display-4 fw-bold">Community Summer Festival</h1>
+                    <p class="lead">August 20-22, 2025 | Central Park Community Center</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Summer Festival</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="register.html">Register</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="py-5">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="text-center mb-5">
+                        <h2 class="display-5 fw-bold text-primary">Event Registration</h2>
+                        <p class="lead text-secondary">Join us for three amazing days of community celebration!</p>
+                    </div>
+
+                    <!-- Registration Form -->
+                    <div class="card shadow">
+                        <div class="card-body p-4">
+                            <form id="registrationForm" method="post" action="#" novalidate>
+                                <!-- Personal Information -->
+                                <div class="mb-4">
+                                    <h4 class="text-primary fw-bold mb-3">Personal Information</h4>
+                                    
+                                    <div class="row">
+                                        <div class="col-md-6 mb-3">
+                                            <label for="firstName" class="form-label fw-bold">First Name <span class="text-danger">*</span></label>
+                                            <input type="text" class="form-control" id="firstName" name="firstName" required>
+                                        </div>
+                                        <div class="col-md-6 mb-3">
+                                            <label for="lastName" class="form-label fw-bold">Last Name <span class="text-danger">*</span></label>
+                                            <input type="text" class="form-control" id="lastName" name="lastName" required>
+                                        </div>
+                                    </div>
+
+                                    <div class="row">
+                                        <div class="col-md-6 mb-3">
+                                            <label for="email" class="form-label fw-bold">Email Address <span class="text-danger">*</span></label>
+                                            <input type="email" class="form-control" id="email" name="email" required>
+                                        </div>
+                                        <div class="col-md-6 mb-3">
+                                            <label for="phone" class="form-label fw-bold">Phone Number</label>
+                                            <input type="tel" class="form-control" id="phone" name="phone">
+                                        </div>
+                                    </div>
+
+                                    <div class="mb-3">
+                                        <label for="address" class="form-label fw-bold">Address</label>
+                                        <textarea class="form-control" id="address" name="address" rows="2"></textarea>
+                                    </div>
+                                </div>
+
+                                <!-- Event Preferences -->
+                                <div class="mb-4">
+                                    <h4 class="text-primary fw-bold mb-3">Event Preferences</h4>
+
+                                    <!-- Age Group -->
+                                    <div class="mb-3">
+                                        <label class="form-label fw-bold">Age Group <span class="text-danger">*</span></label>
+                                        <div>
+                                            <div class="form-check form-check-inline">
+                                                <input class="form-check-input" type="radio" name="ageGroup" id="child" value="child" required>
+                                                <label class="form-check-label" for="child">Child (Under 12)</label>
+                                            </div>
+                                            <div class="form-check form-check-inline">
+                                                <input class="form-check-input" type="radio" name="ageGroup" id="teen" value="teen" required>
+                                                <label class="form-check-label" for="teen">Teen (13-17)</label>
+                                            </div>
+                                            <div class="form-check form-check-inline">
+                                                <input class="form-check-input" type="radio" name="ageGroup" id="adult" value="adult" required>
+                                                <label class="form-check-label" for="adult">Adult (18+)</label>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Attendance Days -->
+                                    <div class="mb-3">
+                                        <label for="attendanceDays" class="form-label fw-bold">Which days will you attend? <span class="text-danger">*</span></label>
+                                        <select class="form-select" id="attendanceDays" name="attendanceDays" required>
+                                            <option value="">Select attendance days</option>
+                                            <option value="friday">Friday Only</option>
+                                            <option value="saturday">Saturday Only</option>
+                                            <option value="sunday">Sunday Only</option>
+                                            <option value="fri-sat">Friday & Saturday</option>
+                                            <option value="sat-sun">Saturday & Sunday</option>
+                                            <option value="all-days">All Three Days</option>
+                                        </select>
+                                    </div>
+
+                                    <!-- Interested Activities -->
+                                    <div class="mb-3">
+                                        <label class="form-label fw-bold">Activities of Interest (Check all that apply)</label>
+                                        <div class="row">
+                                            <div class="col-md-6">
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="checkbox" value="music" id="music" name="activities">
+                                                    <label class="form-check-label" for="music">Live Music</label>
+                                                </div>
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="checkbox" value="food" id="food" name="activities">
+                                                    <label class="form-check-label" for="food">Food Festival</label>
+                                                </div>
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="checkbox" value="art" id="art" name="activities">
+                                                    <label class="form-check-label" for="art">Art & Crafts</label>
+                                                </div>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="checkbox" value="sports" id="sports" name="activities">
+                                                    <label class="form-check-label" for="sports">Sports Tournament</label>
+                                                </div>
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="checkbox" value="kids" id="kids" name="activities">
+                                                    <label class="form-check-label" for="kids">Kids Activities</label>
+                                                </div>
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="checkbox" value="culture" id="culture" name="activities">
+                                                    <label class="form-check-label" for="culture">Cultural Shows</label>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Special Requirements -->
+                                    <div class="mb-3">
+                                        <label for="specialRequirements" class="form-label fw-bold">Special Requirements or Comments</label>
+                                        <textarea class="form-control" id="specialRequirements" name="specialRequirements" rows="3" placeholder="Any dietary restrictions, accessibility needs, or other special requirements..."></textarea>
+                                    </div>
+                                </div>
+
+                                <!-- Emergency Contact -->
+                                <div class="mb-4">
+                                    <h4 class="text-primary fw-bold mb-3">Emergency Contact</h4>
+                                    
+                                    <div class="row">
+                                        <div class="col-md-6 mb-3">
+                                            <label for="emergencyName" class="form-label fw-bold">Contact Name</label>
+                                            <input type="text" class="form-control" id="emergencyName" name="emergencyName">
+                                        </div>
+                                        <div class="col-md-6 mb-3">
+                                            <label for="emergencyPhone" class="form-label fw-bold">Contact Phone</label>
+                                            <input type="tel" class="form-control" id="emergencyPhone" name="emergencyPhone">
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Terms and Conditions -->
+                                <div class="mb-4">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox" value="" id="terms" name="terms" required>
+                                        <label class="form-check-label" for="terms">
+                                            I agree to the <a href="#" class="text-primary">terms and conditions</a> and consent to receive event updates via email <span class="text-danger">*</span>
+                                        </label>
+                                    </div>
+                                </div>
+
+                                <!-- Submit Button -->
+                                <div class="text-center">
+                                    <button type="submit" class="btn btn-primary btn-lg px-5">Complete Registration</button>
+                                    <button type="reset" class="btn btn-outline-secondary btn-lg px-4 ms-3">Clear Form</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+
+                    <!-- Additional Info Box -->
+                    <div class="custom-box mt-4">
+                        <h5 class="text-primary fw-bold">Registration Information</h5>
+                        <p class="mb-1"><strong>Registration Deadline:</strong> August 15, 2025</p>
+                        <p class="mb-1"><strong>Cost:</strong> Free admission for all community members</p>
+                        <p class="mb-1"><strong>Confirmation:</strong> You will receive a confirmation email within 24 hours</p>
+                        <p class="mb-0"><strong>Questions?</strong> Contact us at info@summerfestival.com or (555) 123-4567</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5 class="fw-bold">Community Summer Festival</h5>
+                    <p class="text-light">Bringing the community together through celebration, culture, and fun.</p>
+                </div>
+                <div class="col-md-6">
+                    <h6 class="fw-bold">Contact Information</h6>
+                    <p class="text-light mb-1">📧 info@summerfestival.com</p>
+                    <p class="text-light mb-1">📞 (555) 123-4567</p>
+                    <p class="text-light">📍 Central Park Community Center</p>
+                </div>
+            </div>
+            <hr class="border-light">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <p class="text-light mb-0">&copy; 2025 Community Summer Festival. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
